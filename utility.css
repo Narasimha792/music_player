@@ -1,0 +1,61 @@
+.invert{
+    filter: invert(1);
+}
+.t{
+    padding:  20px 30px;
+}
+.h{
+    font-size: 10px;
+}
+#nav1-button{
+    height: 30px;
+    width: auto;
+    border: none;
+    border-radius: 22px;
+    font-size: 13px;
+    cursor: pointer;
+}
+#nav1-button:hover{
+   width: 120px;
+   height: 32px;
+   transition: ease-in-out;
+}
+.first{
+    height: auto;
+    width: 90%;
+    background-color: #1f1f1f;
+    margin-left: 15px;
+    border-radius: 7px;
+    margin-top: 30px;
+}
+.hover:hover{
+    text-decoration: underline;
+}
+.player-icons img{
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+    margin: 0px;
+    padding: 0px;
+}
+.flex{
+    display: flex;
+}
+.evenlyspaced{
+    display: flex;
+    justify-content: space-between;
+}
+.space-between{
+    display: flex;
+    /* justify-content: space-between; */
+}
+.spacebetweenicons{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+    gap: 0px 20vw;
+}
+.flex-column{
+    display:flex;
+    flex-direction: column;
+}

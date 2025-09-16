@@ -1,0 +1,10 @@
+<!-- volume-solid-black.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#000" aria-hidden="true">
+  <title>Volume</title>
+  <!-- speaker -->
+  <path d="M3 9v6h4l5 4V5L7 9H3z"/>
+  <!-- inner wave -->
+  <path d="M14.5 12c0-1.1-.44-2.1-1.17-2.83l-.83.95c.48.48.8 1.12.8 1.88s-.32 1.4-.8 1.88l.83.95c.73-.73 1.17-1.73 1.17-2.83z"/>
+  <!-- outer wave -->
+  <path d="M17 12c0-2.21-.9-4.21-2.36-5.66l-.83.83C15.48 8.7 16.5 10.28 16.5 12s-1.02 3.3-2.69 4.83l.83.83C16.1 16.21 17 14.21 17 12z"/>
+</svg>

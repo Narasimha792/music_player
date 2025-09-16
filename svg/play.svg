@@ -1,0 +1,6 @@
+<!-- 100x100px green circle with a solid black play triangle -->
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="Play">
+  <title>Play</title>
+  <circle cx="50" cy="50" r="48" fill="#1db954" /> <!-- green background -->
+  <polygon points="40,30 40,70 72,50" fill="#000000" /> <!-- black play triangle -->
+</svg>
